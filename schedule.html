@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Расписание — Gymro</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header>
+  <div class="container header-inner">
+    <div class="brand">
+      <div class="brand-badge"></div>
+      <h2>Gymro</h2>
+    </div>
+
+    <nav>
+      <a href="index.html">Главная</a>
+      <a href="schedule.html" class="active">Расписание</a>
+      <a href="booking.html">Запись</a>
+      <a href="my-bookings.html">Мои записи</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <div class="section-head">
+    <h1>Расписание тренировок</h1>
+    <p>Выбери подходящее занятие и перейди к записи в один клик.</p>
+  </div>
+
+  <div id="workouts-list" class="grid"></div>
+</main>
+
+<footer>
+  <div class="container footer-inner">
+    Gymro MVP • Smart Fitness Schedule
+  </div>
+</footer>
+
+<script src="js/data.js"></script>
+<script src="js/schedule.js"></script>
+</body>
+</html>

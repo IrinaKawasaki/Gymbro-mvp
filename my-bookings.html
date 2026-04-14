@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Мои записи — Gymro</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header>
+  <div class="container header-inner">
+    <div class="brand">
+      <div class="brand-badge"></div>
+      <h2>Gymro</h2>
+    </div>
+
+    <nav>
+      <a href="index.html">Главная</a>
+      <a href="schedule.html">Расписание</a>
+      <a href="booking.html">Запись</a>
+      <a href="my-bookings.html" class="active">Мои записи</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <div class="section-head">
+    <h1>Мои записи</h1>
+    <p>Здесь отображаются отправленные заявки на тренировки.</p>
+  </div>
+
+  <div id="empty-message"></div>
+
+  <div class="table-wrap">
+    <table id="bookings-table">
+      <thead>
+        <tr>
+          <th>Дата записи</th>
+          <th>Имя</th>
+          <th>Email</th>
+          <th>Тренировка</th>
+          <th>Дата</th>
+          <th>Время</th>
+          <th>Статус</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </div>
+
+  <button id="clear-btn" class="btn btn-secondary" style="margin-top: 20px;">
+    Очистить записи
+  </button>
+</main>
+
+<footer>
+  <div class="container footer-inner">
+    Gymro MVP • Personal Booking History
+  </div>
+</footer>
+
+<script src="js/my-bookings.js"></script>
+</body>
+</html>
